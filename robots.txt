@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portal.redesinodo.com.br/sitemap.xml
