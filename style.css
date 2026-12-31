@@ -102,6 +102,13 @@ a{color:inherit}
 .rodape nav{display:flex;gap:22px;flex-wrap:wrap}
 .rodape nav a{color:#c9d6ea;text-decoration:none;font-weight:600;font-size:14px}
 .rodape nav a:hover{color:var(--ouro-claro)}
+
+.sem-limites{max-width:920px;margin:44px auto 0;background:linear-gradient(165deg,var(--azul),var(--azul-2));color:#fff;border:1px solid rgba(212,175,55,.55);border-radius:24px;padding:34px 36px;text-align:center}
+.sem-limites h3{font-size:clamp(24px,3.4vw,34px);color:var(--ouro-claro);margin:0 0 12px}
+.sem-limites-texto{color:#e8eef8;max-width:780px;margin:0 auto 16px;font-size:17px}
+.sem-limites-podcast{color:#d7e1f2;max-width:820px;margin:0 auto;font-size:15px}
+.sem-limites-podcast strong{color:#fff}
+.sem-limites-nota{color:#b9c8df;font-size:14px;margin:16px 0 0}
 @media (max-width:1100px){.grade-planos{grid-template-columns:1fr}}
 @media (max-width:900px){
   .hero{grid-template-columns:1fr}
