@@ -82,7 +82,9 @@ a{color:inherit}
 .faixas span{color:var(--cinza);font-weight:600}
 .faixas strong{color:var(--azul);font-size:24px;font-weight:900;white-space:nowrap}
 .faixas strong small{font-size:14px;color:var(--cinza);font-weight:700}
-.faixas strong.faixa-orcamento{font-size:16px;white-space:normal;text-align:right}
+.periodo-planos{display:flex;gap:8px;margin:16px 0 0}
+.periodo-botao{flex:1;border:1px solid #d8c47a;background:#fff;color:var(--azul);border-radius:999px;padding:10px 12px;font:inherit;font-weight:800;cursor:pointer}
+.periodo-botao.ativo{background:var(--azul);color:#fff;border-color:var(--azul)}
 .planos-nota{margin:26px 0 0;color:var(--cinza)}
 .planos-nota a{font-weight:700}
 .grade-cursos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}

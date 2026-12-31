@@ -59,7 +59,7 @@
     <h2>Um aplicativo para a vida da igreja</h2>
     <div class="duas-colunas">
       <p>O <strong>SINODO</strong> reúne, em um só lugar, o cuidado administrativo e a comunhão da comunidade. A liderança organiza o caixa, os membros e os documentos; a igreja acompanha avisos, cultos, pedidos de oração, devocional e podcast.</p>
-      <p>Cada igreja tem o seu espaço separado e cada pessoa entra só na área que a liderança liberou para ela. O plano é da igreja, não por pessoa: o valor é mensal, por faixa de usuários, para a igreja inteira.</p>
+      <p>Cada igreja tem o seu espaço separado e cada pessoa entra só na área que a liderança liberou para ela. O plano é da igreja, não por pessoa: o valor é mensal ou anual, por faixa de usuários, para a igreja inteira.</p>
     </div>
     <div class="numeros">
       <div><strong>3</strong><span>áreas: Suporte, Pastoral e Membro</span></div>
@@ -115,7 +115,7 @@
   <section id="planos" class="secao">
     <p class="olho escuro">PLANOS</p>
     <h2>Plano da igreja, não por pessoa</h2>
-    <p class="secao-texto">Comece grátis com a igreja inteira conectada. Quando a igreja crescer além de 30 usuários, o Plano Completo remove os limites do grátis, com valor mensal por faixa de usuários, para a igreja toda, não por pessoa.</p>
+    <p class="secao-texto">Comece grátis com a igreja inteira conectada. Quando a igreja crescer além de 30 usuários, o Plano Completo remove os limites do grátis, com valor mensal ou anual por faixa de usuários. No anual, pague 10 meses e ganhe 2, para a igreja toda, não por pessoa.</p>
     <div class="grade-planos">
       <article class="plano plano-destaque">
         <p class="plano-selo">COMECE AQUI</p>
@@ -139,16 +139,19 @@
         <p class="plano-selo">SEM LIMITES</p>
         <h3>Plano Completo</h3>
         <p class="plano-areas">SUPORTE + PASTORAL + MEMBRO</p>
-        <p class="plano-desc">Gestão e comunidade em um só aplicativo, sem os limites do Plano Grátis. Valor mensal por faixa de usuários:</p>
+        <p class="plano-desc">Gestão e comunidade em um só aplicativo, sem os limites do Plano Grátis. Valor por faixa de usuários:</p>
+        <div class="periodo-planos" role="group" aria-label="Período do Plano Completo">
+          <button type="button" class="periodo-botao ativo" data-periodo="mensal" aria-pressed="true">Mensal</button>
+          <button type="button" class="periodo-botao" data-periodo="anual" aria-pressed="false">Anual: pague 10, ganhe 2</button>
+        </div>
         <div class="faixas">
-          <p><span>31 a 70 usuários</span><strong>R$ 50<small>/mês</small></strong></p>
-          <p><span>71 a 110 usuários</span><strong>R$ 64<small>/mês</small></strong></p>
-          <p><span>111 a 260 usuários</span><strong>R$ 69<small>/mês</small></strong></p>
-          <p><span>261 a 510 usuários</span><strong>R$ 84<small>/mês</small></strong></p>
-          <p><span>511 a 1010 usuários</span><strong>R$ 94<small>/mês</small></strong></p>
-          <p><span>1011 a 2510 usuários</span><strong>R$ 184<small>/mês</small></strong></p>
-          <p><span>2511 a 5010 usuários</span><strong>R$ 234<small>/mês</small></strong></p>
-          <p><span>Acima de 5010 usuários</span><strong class="faixa-orcamento">Solicite orçamento sem compromisso</strong></p>
+          <p><span>31 a 70 usuários</span><strong data-mensal="R$ 50" data-anual="R$ 500">R$ 50<small>/mês</small></strong></p>
+          <p><span>71 a 110 usuários</span><strong data-mensal="R$ 64" data-anual="R$ 640">R$ 64<small>/mês</small></strong></p>
+          <p><span>111 a 260 usuários</span><strong data-mensal="R$ 69" data-anual="R$ 690">R$ 69<small>/mês</small></strong></p>
+          <p><span>261 a 510 usuários</span><strong data-mensal="R$ 84" data-anual="R$ 840">R$ 84<small>/mês</small></strong></p>
+          <p><span>511 a 1010 usuários</span><strong data-mensal="R$ 94" data-anual="R$ 940">R$ 94<small>/mês</small></strong></p>
+          <p><span>1011 a 2510 usuários</span><strong data-mensal="R$ 184" data-anual="R$ 1.840">R$ 184<small>/mês</small></strong></p>
+          <p><span>2511 a 5010 usuários</span><strong data-mensal="R$ 234" data-anual="R$ 2.340">R$ 234<small>/mês</small></strong></p>
         </div>
         <ul>
           <li>Caixa, membros, fichas e número de registro</li>
