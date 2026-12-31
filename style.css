@@ -62,10 +62,7 @@ a{color:inherit}
 .chamada-teste{margin-top:28px;border:1px solid rgba(212,175,55,.55);border-radius:20px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .chamada-teste h3{margin:0 0 8px;font-size:22px}
 .chamada-teste p{margin:0;color:#d7e1f2;max-width:640px}
-.alternar{display:inline-flex;background:#eef2f8;border-radius:999px;padding:5px;margin-bottom:28px}
-.alternar-botao{border:0;background:transparent;padding:10px 26px;border-radius:999px;font-weight:800;font-size:15px;color:var(--cinza);cursor:pointer}
-.alternar-botao.ativo{background:var(--azul);color:#fff}
-.grade-planos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.grade-planos{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;align-items:stretch;max-width:920px;margin:0 auto}
 .plano{position:relative;background:var(--creme);border:1px solid #eadfbc;border-radius:24px;padding:34px 32px;display:flex;flex-direction:column}
 .plano-destaque{border:3px solid var(--ouro);background:#fff8e1}
 .plano-selo{position:absolute;top:-16px;right:28px;background:var(--ouro);color:#231c05;font-weight:900;font-size:13px;letter-spacing:.08em;padding:7px 16px;border-radius:999px;margin:0}
@@ -79,6 +76,13 @@ a{color:inherit}
 .plano li{padding-left:30px;position:relative}
 .plano li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:900}
 .plano .botao{margin-top:auto}
+.faixas{margin:20px 0 6px;border:1px solid #eadfbc;border-radius:16px;overflow:hidden}
+.faixas p{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0;padding:13px 18px;background:#fff}
+.faixas p+p{border-top:1px solid #f0e6c8}
+.faixas span{color:var(--cinza);font-weight:600}
+.faixas strong{color:var(--azul);font-size:24px;font-weight:900;white-space:nowrap}
+.faixas strong small{font-size:14px;color:var(--cinza);font-weight:700}
+.faixas strong.faixa-orcamento{font-size:16px;white-space:normal;text-align:right}
 .planos-nota{margin:26px 0 0;color:var(--cinza)}
 .planos-nota a{font-weight:700}
 .grade-cursos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}

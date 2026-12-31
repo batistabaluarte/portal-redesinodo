@@ -15,18 +15,4 @@
     });
   }
 
-  var botoes = document.querySelectorAll('.alternar-botao');
-  botoes.forEach(function (item) {
-    item.addEventListener('click', function () {
-      var periodo = item.getAttribute('data-periodo');
-      botoes.forEach(function (outro) {
-        var ativo = outro === item;
-        outro.classList.toggle('ativo', ativo);
-        outro.setAttribute('aria-pressed', ativo ? 'true' : 'false');
-      });
-      document.querySelectorAll('[data-mensal][data-anual]').forEach(function (elemento) {
-        elemento.textContent = elemento.getAttribute('data-' + periodo);
-      });
-    });
-  });
 })();
